@@ -26,7 +26,7 @@ out core Python ideas one file at a time.
 - `filehandling.py` - basic file handling examples
 - `Challenge.py` - practice challenge
 - `Challenge1.py` - additional practice challenge
-- `Man.txt` - sample text file used for file exercises
+- `Man.txt` - sample text  file used for file exercises
 
 ## Running The Scripts
 
