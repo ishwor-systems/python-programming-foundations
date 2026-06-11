@@ -18,7 +18,7 @@ out core Python ideas one file at a time.
 
 - `hello.py` - first "Hello World" example
 - `variables.py` - variable basics
-- `function.py` - simple reusable functions and parameters
+- `function.py` - simple re-usable functions and parameters
 - `ifelse.py` - condition examples
 - `input.py` - reading values from the user
 - `loops.py` - loop practice
