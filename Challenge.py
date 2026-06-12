@@ -8,5 +8,7 @@ def find_money_for_road_construction(number_of_people):
 total_money = find_money_for_road_construction(int(input("Enter the number of people: ")))
 print(total_money)
 
+--(print the final result)
+
 
 
