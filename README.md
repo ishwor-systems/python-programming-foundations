@@ -1,6 +1,6 @@
 # PythonforData
 
-This repo is a collection of small Python programs I wrote while learning the
+This repository is a collection of small Python programs I wrote while learning the
 basics. It is less of a single project and more of a practice space for trying
 out core Python ideas one file at a time.
 
